@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>黃龍段304 代墊點工與垃圾分擔管理系統（離線本地版）</title>
+  <title>示範段100 代墊點工與垃圾分擔管理系統（離線本地版）</title>
 
   <style>
 
@@ -443,7 +443,7 @@
       print-color-adjust: exact !important;
     }
 
-    /* 1.jpg Garbage Print Exact Colors */
+    /* Garbage Print 12-Col Colored Table Styles */
     .garbage-pink-col {
       background-color: #e6b8b7 !important;
       color: #000000 !important;
@@ -563,7 +563,7 @@
         <div class="group relative">
           <div class="flex items-center gap-2">
             <h1 id="header-project-title" class="text-lg font-bold tracking-tight text-white hover:text-emerald-300 transition cursor-pointer flex items-center gap-1.5" onclick="openProjectSettingsModal()" title="點擊自訂工程名稱/地號">
-              <span id="display-project-name">黃龍段304</span>
+              <span id="display-project-name">示範段100</span>
               <span class="text-slate-400 text-sm font-normal">代墊點工與垃圾分擔系統</span>
               <span class="text-xs opacity-60 group-hover:opacity-100 transition text-emerald-400">✏️</span>
             </h1>
@@ -713,7 +713,7 @@
               <span>📝</span> 點工記錄與分攤輸入
             </button>
             <button type="button" role="tab" id="labor-subbtn-print" aria-selected="false" onclick="setLaborSubView('print')" class="subtab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900">
-              <span>🖨️</span> 點工列印畫面 (照片1 15欄格式)
+              <span>🖨️</span> 點工列印畫面 (15欄標準格式)
             </button>
           </div>
 
@@ -827,7 +827,7 @@
         </div>
       </div>
 
-      <!-- LABOR SUBVIEW B: PRINT (PHOTO 1 EXACT 15-COL FORMAT) -->
+      <!-- LABOR SUBVIEW B: PRINT (15-COL STANDARD FORMAT) -->
       <div id="labor-print-view" class="hidden space-y-3">
         <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2 no-print">
           <div class="text-xs sm:text-sm text-indigo-950 font-semibold flex items-center gap-2">
@@ -851,7 +851,7 @@
     </section>
 
     <!-- ==========================================
-         TAB 3: 垃圾分擔 (GARBAGE: EDIT + 1.JPG PRINT)
+         TAB 3: 垃圾分擔 (GARBAGE: EDIT + 12-COL PRINT)
     =========================================== -->
     <section id="tab-garbage" class="hidden space-y-4">
       <!-- Garbage Module Top Control Card (Hidden on Print) -->
@@ -977,7 +977,7 @@
         </div>
       </div>
 
-      <!-- GARBAGE SUBVIEW B: PRINT (1.JPG EXACT 12-COL COLORED FORMAT) -->
+      <!-- GARBAGE SUBVIEW B: PRINT (12-COL COLORED FORMAT) -->
       <div id="garbage-print-view" class="hidden space-y-3">
         <div class="bg-sky-50 border border-sky-200 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2 no-print">
           <div class="text-xs sm:text-sm text-sky-950 font-semibold flex items-center gap-2">
@@ -1014,7 +1014,7 @@
                 <h2 class="text-base font-bold text-slate-800 flex items-center gap-1.5">
                   <span>🏗️</span> 工程建案資訊與地號設定
                 </h2>
-                <p class="text-xs text-slate-500">可自由填寫建案名稱與地號（如：黃龍段304），一鍵同步頂端標題與所有點工／垃圾請款單工地名稱。</p>
+                <p class="text-xs text-slate-500">可自由填寫建案名稱與地號（如：示範段100），一鍵同步頂端標題與所有點工／垃圾請款單工地名稱。</p>
               </div>
               <button type="button" onclick="openProjectSettingsModal()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold flex items-center gap-1">
                 ✏️ 編輯工程資訊
@@ -1023,7 +1023,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs bg-slate-50 p-3 rounded-xl border border-slate-200">
               <div>
                 <span class="text-slate-500">當前工程名稱/地號：</span>
-                <span id="settings-display-proj-name" class="font-bold text-slate-800 block text-sm mt-0.5">黃龍段304</span>
+                <span id="settings-display-proj-name" class="font-bold text-slate-800 block text-sm mt-0.5">示範段100</span>
               </div>
               <div>
                 <span class="text-slate-500">副標題/管理說明：</span>
@@ -1073,7 +1073,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <div>
                 <h2 class="text-base font-bold text-slate-800">🏢 廠商合約總金額與可扣款比例設定</h2>
-                <p class="text-xs text-slate-500">對應《黃龍段304代墊點工.xlsx》「廠商累計計價金額」與「廠商分攤總表」，隨時補齊未填寫合約金額之廠商。</p>
+                <p class="text-xs text-slate-500">對應「廠商累計計價金額」與「廠商分攤總表」控管邏輯，隨時補齊未填寫合約金額之廠商。</p>
               </div>
               <button type="button" onclick="openAddVendorModal()" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-semibold">
                 ＋ 新增廠商
@@ -1106,7 +1106,7 @@
               <span>💾</span> 資料自動儲存與備份匯出入
             </h3>
             <p class="text-xs text-slate-600 leading-relaxed">
-              本版本為純離線單機分享版，無任何雲端連線或上傳功能，可放心分享給同事與協力廠商使用。所有輸入的點工記錄、垃圾分攤與合約金額皆安全儲存於各自瀏覽器本機（共用資料庫 Key：<code class="bg-slate-100 px-1 rounded">huanglong304_cost_sharing_v2</code>），並可隨時離線匯出 Excel 報表或 JSON 備份檔交換。
+              本版本為純離線單機分享版，無任何雲端連線或上傳功能，可放心分享給同事與協力廠商使用。所有輸入的點工記錄、垃圾分攤與合約金額皆安全儲存於各自瀏覽器本機（共用資料庫 Key：<code class="bg-slate-100 px-1 rounded">demo_cost_sharing_v2</code>），並可隨時離線匯出 Excel 報表或 JSON 備份檔交換。
             </p>
             <div class="pt-2 space-y-2">
               <button type="button" onclick="exportFullExcel()" class="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs sm:text-sm font-semibold shadow-sm transition flex items-center justify-center gap-2">
@@ -1124,13 +1124,13 @@
 
           <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-3">
             <h3 class="text-sm font-bold text-slate-800 flex items-center gap-1.5">
-              <span>🔄</span> 還原預設值（《黃龍段304代墊點工.xlsx》原始資料）
+              <span>🔄</span> 還原預設值（系統內建示範資料）
             </h3>
             <p class="text-xs text-slate-500">
-              若想清除測試修改並回到《黃龍段304代墊點工.xlsx》的完整初始狀態，請點擊下方按鈕。
+              若想清除測試修改並回到系統內建示範資料的完整初始狀態，請點擊下方按鈕。
             </p>
             <button type="button" onclick="openResetConfirmModal()" class="w-full py-2 px-4 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 rounded-lg text-xs font-semibold transition">
-              重置回《黃龍段304》Excel 預設資料
+              重置回系統內建示範資料
             </button>
           </div>
         </div>
@@ -1174,11 +1174,11 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <div>
             <label class="block font-semibold text-slate-700 mb-1">左表抬頭名稱（印在頂端大標題）</label>
-            <input id="new-period-title" type="text" placeholder="例如：龍盟垃圾分攤記錄表" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
+            <input id="new-period-title" type="text" placeholder="例如：清運A垃圾分攤記錄表" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
           </div>
           <div id="new-period-summary-title-wrap">
             <label class="block font-semibold text-slate-700 mb-1">右表抬頭名稱（月分攤表標題）</label>
-            <input id="new-period-summary-title" type="text" placeholder="例如：龍盟垃圾月分攤表" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
+            <input id="new-period-summary-title" type="text" placeholder="例如：清運A垃圾月分攤表" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
           </div>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -1228,11 +1228,11 @@
         <div class="grid grid-cols-2 gap-2">
           <div>
             <label class="block font-semibold text-slate-700 mb-1">工地名稱</label>
-            <input id="new-period-site" type="text" value="黃龍段304" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
+            <input id="new-period-site" type="text" value="示範段100" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
           </div>
           <div>
             <label class="block font-semibold text-slate-700 mb-1">記錄人</label>
-            <input id="new-period-recorder" type="text" value="林盟淳" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
+            <input id="new-period-recorder" type="text" value="工務B" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
           </div>
         </div>
       </div>
@@ -1253,7 +1253,7 @@
       <div class="p-4 space-y-3 text-xs sm:text-sm">
         <div>
           <label class="block font-semibold text-slate-700 mb-1">廠商名稱 (抬頭)</label>
-          <input id="add-vendor-name" type="text" placeholder="例如：新時代" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
+          <input id="add-vendor-name" type="text" placeholder="例如：廠商J" class="w-full px-3 py-2 border border-slate-300 rounded-lg" />
         </div>
         <div class="grid grid-cols-2 gap-2">
           <div>
@@ -1288,7 +1288,7 @@
     <div class="bg-white rounded-2xl shadow-xl max-w-sm w-full overflow-hidden border border-slate-200">
       <div class="p-4 bg-rose-600 text-white font-bold text-sm">確認重置系統資料？</div>
       <div class="p-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
-        這將會清除您在瀏覽器中新增或修改的紀錄，並完全還原回《黃龍段304代墊點工.xlsx》的預設資料。
+        這將會清除您在瀏覽器中新增或修改的紀錄，並完全還原回系統內建示範資料的預設狀態。
       </div>
       <div class="p-3 bg-slate-50 border-t border-slate-200 flex justify-end gap-2">
         <button type="button" onclick="closeModal('modal-reset-confirm')" class="px-4 py-1.5 bg-slate-200 text-slate-700 rounded-lg text-xs font-semibold">取消</button>
@@ -1308,13 +1308,13 @@
       </div>
       <div class="p-4 space-y-3.5 text-xs sm:text-sm">
         <div>
-          <label class="block font-semibold text-slate-700 mb-1">公司全名（例：龍盟民生垃圾分攤、紅梅人力）</label>
-          <input id="add-cat-name" type="text" placeholder="例如：龍盟民生垃圾分攤" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <label class="block font-semibold text-slate-700 mb-1">公司全名（例：清運A垃圾分攤、人力B）</label>
+          <input id="add-cat-name" type="text" placeholder="例如：清運A垃圾分攤" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500" />
         </div>
         <div class="grid grid-cols-2 gap-2.5">
           <div>
             <label class="block font-semibold text-slate-700 mb-1">分頁按鈕簡稱</label>
-            <input id="add-cat-short" type="text" placeholder="例如：龍盟垃圾" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            <input id="add-cat-short" type="text" placeholder="例如：清運A" class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500" />
           </div>
           <div>
             <label class="block font-semibold text-slate-700 mb-1">歸屬模組分類</label>
@@ -1365,7 +1365,7 @@
       <div class="p-4 space-y-3.5 text-xs sm:text-sm">
         <div>
           <label class="block font-semibold text-slate-700 mb-1">工程專案名稱 / 地號 (顯示於左上角大標題)</label>
-          <input id="input-proj-name" type="text" placeholder="例如：黃龍段304" class="w-full px-3 py-2 border border-slate-300 rounded-lg font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <input id="input-proj-name" type="text" placeholder="例如：示範段100" class="w-full px-3 py-2 border border-slate-300 rounded-lg font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-500" />
         </div>
         <div>
           <label class="block font-semibold text-slate-700 mb-1">副標題 / 備註說明文字</label>
@@ -1386,7 +1386,7 @@
   </div>
 
   <script>
-    const STORAGE_KEY = 'huanglong304_cost_sharing_v2';
+    const STORAGE_KEY = 'demo_cost_sharing_v2';
 
     function escapeHtml(str) {
       return String(str === undefined || str === null ? '' : str)
@@ -1430,99 +1430,99 @@
     function createInitialState() {
       const vendors = [
         { id: 'v_comp', name: '公司', workItem: '工地自行吸收', contractNo: '-', contractAmount: 0, sharePct: 100, extraDeduction: 0, isCompany: true },
-        { id: 'v_1', name: '億瑞德', workItem: '施工電梯、塔吊', contractNo: 'A0801、A0901', contractAmount: 10134600, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_2', name: '永記', workItem: '土方', contractNo: 'B02', contractAmount: 13000000.65, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_3', name: '威辰', workItem: '安全支撐', contractNo: 'B0304', contractAmount: 23000000, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_4', name: '豫立', workItem: '放樣', contractNo: 'C0101', contractAmount: 1373484, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_5', name: '顯文', workItem: '模板', contractNo: 'C04', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_6', name: '晟宏', workItem: '鋼筋', contractNo: 'C0501', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_7', name: '立裕', workItem: '泵浦車', contractNo: 'C0801', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_8', name: '厚泉', workItem: '水電', contractNo: '-', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_9', name: '凱富', workItem: '防水', contractNo: 'C1001', contractAmount: 630000, sharePct: 1, extraDeduction: 0, isCompany: false },
-        { id: 'v_10', name: '新時代', workItem: '其他配合工項', contractNo: '-', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false }
+        { id: 'v_1', name: '廠商A', workItem: '施工電梯、塔吊', contractNo: 'A0801、A0901', contractAmount: 10134600, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_2', name: '廠商B', workItem: '土方', contractNo: 'B02', contractAmount: 13000000.65, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_3', name: '廠商C', workItem: '安全支撐', contractNo: 'B0304', contractAmount: 23000000, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_4', name: '廠商D', workItem: '放樣', contractNo: 'C0101', contractAmount: 1373484, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_5', name: '廠商E', workItem: '模板', contractNo: 'C04', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_6', name: '廠商F', workItem: '鋼筋', contractNo: 'C0501', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_7', name: '廠商G', workItem: '泵浦車', contractNo: 'C0801', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_8', name: '廠商H', workItem: '水電', contractNo: '-', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_9', name: '廠商I', workItem: '防水', contractNo: 'C1001', contractAmount: 630000, sharePct: 1, extraDeduction: 0, isCompany: false },
+        { id: 'v_10', name: '廠商J', workItem: '其他配合工項', contractNo: '-', contractAmount: 0, sharePct: 1, extraDeduction: 0, isCompany: false }
       ];
 
       const categories = [
         {
-          id: 'cat_yiyang',
-          name: '驛陽.紅梅 (點工)',
-          shortName: '驛陽.紅梅',
+          id: 'cat_labor_a',
+          name: '人力A・人力B (點工)',
+          shortName: '人力A・B',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_yiyang_202607',
-              label: '2026年7月 (驛陽)',
-              title: '驛陽點工工作記錄表',
+              id: 'p_labor_a_202607',
+              label: '2026年7月 (人力A)',
+              title: '人力A點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1900,
               otRateUntaxed: 300,
-              vendorOrder: ["公司", "永記", "凱富"],
-              days: generateDaysArray(2026, 7, 1, {"2026-07-21": {"am": 1, "pm": 1, "desc": "協助大底加深區灌漿", "v1": "永記", "q1": 1}, "2026-07-22": {"am": 1, "pm": 1, "desc": "筏基底部涵管打洞、協助抽水", "v1": "永記", "q1": 1}, "2026-07-23": {"am": 1, "pm": 1, "desc": "馬達解壓井固定並調整水平", "v1": "凱富", "q1": 1}, "2026-07-24": {"am": 2, "pm": 2, "ot": 2, "desc": "馬達解壓井帆布鋪設，協助抽水、大底灌漿前準備工作", "v1": "凱富", "q1": 2, "v2": "公司", "o2": 2}, "2026-07-25": {"am": 1, "pm": 1, "ot": 2, "desc": "協助大底灌漿", "v1": "永記", "q1": 1, "v2": "公司", "o2": 2}})
+              vendorOrder: ["公司", "廠商B", "廠商I"],
+              days: generateDaysArray(2026, 7, 1, {"2026-07-21": {"am": 1, "pm": 1, "desc": "協助大底加深區灌漿", "v1": "廠商B", "q1": 1}, "2026-07-22": {"am": 1, "pm": 1, "desc": "筏基底部涵管打洞、協助抽水", "v1": "廠商B", "q1": 1}, "2026-07-23": {"am": 1, "pm": 1, "desc": "馬達解壓井固定並調整水平", "v1": "廠商I", "q1": 1}, "2026-07-24": {"am": 2, "pm": 2, "ot": 2, "desc": "馬達解壓井帆布鋪設，協助抽水、大底灌漿前準備工作", "v1": "廠商I", "q1": 2, "v2": "公司", "o2": 2}, "2026-07-25": {"am": 1, "pm": 1, "ot": 2, "desc": "協助大底灌漿", "v1": "廠商B", "q1": 1, "v2": "公司", "o2": 2}})
             },
             {
-              id: 'p_yiyang_202608',
-              label: '2026年8月 (紅梅)',
-              title: '紅梅點工工作記錄表',
+              id: 'p_labor_a_202608',
+              label: '2026年8月 (人力B)',
+              title: '人力B點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 8,
               monthLabel: '8',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 300,
-              vendorOrder: ["公司", "永記", "威辰", "顯文", "晟宏"],
-              days: generateDaysArray(2026, 8, 1, {"2026-08-03": {"am": 1, "pm": 1, "desc": "基地內及時抽水", "v1": "永記", "q1": 1}, "2026-08-04": {"am": 1, "pm": 1, "desc": "基地內抽水，協助移除多餘馬達，工區清潔", "v1": "永記", "q1": 1}, "2026-08-12": {"am": 1, "pm": 1, "desc": "協助拉止水帶", "v1": "公司", "q1": 1}, "2026-08-13": {"am": 1, "pm": 1, "desc": "灌漿前準備，協助拉止水帶", "v1": "威辰", "q1": 1}, "2026-08-14": {"am": 1, "pm": 1, "ot": 4, "desc": "協助B3FL灌漿、放止水帶", "v1": "公司", "q1": 1, "o1": 4}, "2026-08-15": {"am": 1, "pm": 1, "desc": "協助物料搬移，灑水養護，協助放樣彈線(外牆外推)", "v1": "顯文", "q1": 1}, "2026-08-17": {"am": 2, "pm": 2, "desc": "清理安全支撐上的廢土", "v1": "威辰", "q1": 2}, "2026-08-18": {"am": 1, "pm": 1, "desc": "拆除隔音罩，水塔內廢土清理，", "v1": "公司", "q1": 1}, "2026-08-19": {"am": 1, "pm": 1, "desc": "清理沉沙桶泥沙", "v1": "公司", "q1": 1}, "2026-08-20": {"am": 1, "pm": 1, "desc": "清理B3F外牆土石，清理顧台土石，協助被田清運", "v1": "永記", "q1": 1}, "2026-08-21": {"am": 1, "pm": 1, "desc": "B3F半牆、拉止水帶", "v1": "公司", "q1": 1}, "2026-08-22": {"am": 3, "pm": 3, "desc": "止水帶施作、半牆泥土沖洗", "v1": "威辰", "q1": 2, "v2": "永記", "q2": 1}, "2026-08-28": {"am": 1, "pm": 1, "desc": "B2F半牆、車道清洗、止水帶施作", "v1": "顯文", "q1": 1}, "2026-08-29": {"am": 1, "pm": 1, "ot": 1, "desc": "支援灌漿", "v1": "公司", "q1": 1, "o1": 1}, "2026-08-30": {"am": 1, "pm": 1, "desc": "灑水養護、封膜前清潔，工區清潔，半牆處植筋", "v1": "晟宏", "q1": 1}, "2026-08-31": {"am": 1, "pm": 1, "desc": "植筋、撿拾垃圾", "v1": "晟宏", "q1": 1}})
+              vendorOrder: ["公司", "廠商B", "廠商C", "廠商E", "廠商F"],
+              days: generateDaysArray(2026, 8, 1, {"2026-08-03": {"am": 1, "pm": 1, "desc": "基地內及時抽水", "v1": "廠商B", "q1": 1}, "2026-08-04": {"am": 1, "pm": 1, "desc": "基地內抽水，協助移除多餘馬達，工區清潔", "v1": "廠商B", "q1": 1}, "2026-08-12": {"am": 1, "pm": 1, "desc": "協助拉止水帶", "v1": "公司", "q1": 1}, "2026-08-13": {"am": 1, "pm": 1, "desc": "灌漿前準備，協助拉止水帶", "v1": "廠商C", "q1": 1}, "2026-08-14": {"am": 1, "pm": 1, "ot": 4, "desc": "協助B3FL灌漿、放止水帶", "v1": "公司", "q1": 1, "o1": 4}, "2026-08-15": {"am": 1, "pm": 1, "desc": "協助物料搬移，灑水養護，協助放樣彈線(外牆外推)", "v1": "廠商E", "q1": 1}, "2026-08-17": {"am": 2, "pm": 2, "desc": "清理安全支撐上的廢土", "v1": "廠商C", "q1": 2}, "2026-08-18": {"am": 1, "pm": 1, "desc": "拆除隔音罩，水塔內廢土清理，", "v1": "公司", "q1": 1}, "2026-08-19": {"am": 1, "pm": 1, "desc": "清理沉沙桶泥沙", "v1": "公司", "q1": 1}, "2026-08-20": {"am": 1, "pm": 1, "desc": "清理B3F外牆土石，清理顧台土石，協助被田清運", "v1": "廠商B", "q1": 1}, "2026-08-21": {"am": 1, "pm": 1, "desc": "B3F半牆、拉止水帶", "v1": "公司", "q1": 1}, "2026-08-22": {"am": 3, "pm": 3, "desc": "止水帶施作、半牆泥土沖洗", "v1": "廠商C", "q1": 2, "v2": "廠商B", "q2": 1}, "2026-08-28": {"am": 1, "pm": 1, "desc": "B2F半牆、車道清洗、止水帶施作", "v1": "廠商E", "q1": 1}, "2026-08-29": {"am": 1, "pm": 1, "ot": 1, "desc": "支援灌漿", "v1": "公司", "q1": 1, "o1": 1}, "2026-08-30": {"am": 1, "pm": 1, "desc": "灑水養護、封膜前清潔，工區清潔，半牆處植筋", "v1": "廠商F", "q1": 1}, "2026-08-31": {"am": 1, "pm": 1, "desc": "植筋、撿拾垃圾", "v1": "廠商F", "q1": 1}})
             },
             {
-              id: 'p_yiyang_202609',
-              label: '2026年9月 (紅梅)',
-              title: '紅梅點工工作記錄表',
+              id: 'p_labor_a_202609',
+              label: '2026年9月 (人力B)',
+              title: '人力B點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 9,
               monthLabel: '9',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 300,
-              vendorOrder: ["公司", "厚泉", "威辰", "顯文", "晟宏"],
-              days: generateDaysArray(2026, 9, 1, {"2026-09-03": {"am": 1, "pm": 1, "desc": "工區清潔，物料整理。", "v1": "顯文", "q1": 1}, "2026-09-04": {"am": 1, "pm": 1, "desc": "木屑清理，工區清潔，物料搬移。", "v1": "晟宏", "q1": 1}, "2026-09-09": {"am": 1, "pm": 1, "desc": "B2FL拉止水帶。", "v1": "公司", "q1": 1}, "2026-09-10": {"am": 1, "pm": 1, "desc": "工區清潔(B2FL版面)，協助修改鷹架。", "v1": "公司", "q1": 1}, "2026-09-11": {"am": 1, "pm": 1, "desc": "B2FL標高器、高程，版面清潔。", "v1": "威辰", "q1": 1}, "2026-09-12": {"am": 1, "pm": 1, "ot": 1, "desc": "協助灌漿(B2FL)。", "v1": "公司", "q1": 1, "o1": 1}, "2026-09-14": {"am": 2, "pm": 2, "desc": "支撐拆除前土石清除(支撐上)。避免土石落入外牆。協助工務所放樣外牆線(外推)。工區清潔。回收工具。灑水養護。協助馬達維修。", "v1": "公司", "q1": 1, "v2": "晟宏", "q2": 1}, "2026-09-17": {"am": 1, "pm": 1, "desc": "B2FL清除外牆土石，外牆結構清洗。", "v1": "威辰", "q1": 1}, "2026-09-18": {"am": 1, "pm": 1, "desc": "工區清潔，廢土集中，協助抽水。", "v1": "公司", "q1": 1}, "2026-09-21": {"am": 1, "pm": 1, "desc": "拉外牆止水帶。", "v1": "公司", "q1": 1}, "2026-09-22": {"am": 1, "pm": 1, "desc": "封模前清潔，拆除支撐後顧台土石清運。", "v1": "威辰", "q1": 1}, "2026-09-23": {"am": 1, "pm": 1, "desc": "B2F廢棄物清理，鷹架調整搭設。", "v1": "顯文", "q1": 1}, "2026-09-27": {"am": 1, "pm": 1, "desc": "垃圾清理，放車道標高器，拉車道止水帶，設置半牆保護層、灌漿前清洗。", "v1": "厚泉", "q1": 1}, "2026-09-28": {"am": 1, "pm": 1, "ot": 1, "desc": "協助B2F半牆及車道版灌漿。", "v1": "公司", "q1": 1, "o1": 1}})
+              vendorOrder: ["公司", "廠商H", "廠商C", "廠商E", "廠商F"],
+              days: generateDaysArray(2026, 9, 1, {"2026-09-03": {"am": 1, "pm": 1, "desc": "工區清潔，物料整理。", "v1": "廠商E", "q1": 1}, "2026-09-04": {"am": 1, "pm": 1, "desc": "木屑清理，工區清潔，物料搬移。", "v1": "廠商F", "q1": 1}, "2026-09-09": {"am": 1, "pm": 1, "desc": "B2FL拉止水帶。", "v1": "公司", "q1": 1}, "2026-09-10": {"am": 1, "pm": 1, "desc": "工區清潔(B2FL版面)，協助修改鷹架。", "v1": "公司", "q1": 1}, "2026-09-11": {"am": 1, "pm": 1, "desc": "B2FL標高器、高程，版面清潔。", "v1": "廠商C", "q1": 1}, "2026-09-12": {"am": 1, "pm": 1, "ot": 1, "desc": "協助灌漿(B2FL)。", "v1": "公司", "q1": 1, "o1": 1}, "2026-09-14": {"am": 2, "pm": 2, "desc": "支撐拆除前土石清除(支撐上)。避免土石落入外牆。協助工務所放樣外牆線(外推)。工區清潔。回收工具。灑水養護。協助馬達維修。", "v1": "公司", "q1": 1, "v2": "廠商F", "q2": 1}, "2026-09-17": {"am": 1, "pm": 1, "desc": "B2FL清除外牆土石，外牆結構清洗。", "v1": "廠商C", "q1": 1}, "2026-09-18": {"am": 1, "pm": 1, "desc": "工區清潔，廢土集中，協助抽水。", "v1": "公司", "q1": 1}, "2026-09-21": {"am": 1, "pm": 1, "desc": "拉外牆止水帶。", "v1": "公司", "q1": 1}, "2026-09-22": {"am": 1, "pm": 1, "desc": "封模前清潔，拆除支撐後顧台土石清運。", "v1": "廠商C", "q1": 1}, "2026-09-23": {"am": 1, "pm": 1, "desc": "B2F廢棄物清理，鷹架調整搭設。", "v1": "廠商E", "q1": 1}, "2026-09-27": {"am": 1, "pm": 1, "desc": "垃圾清理，放車道標高器，拉車道止水帶，設置半牆保護層、灌漿前清洗。", "v1": "廠商H", "q1": 1}, "2026-09-28": {"am": 1, "pm": 1, "ot": 1, "desc": "協助B2F半牆及車道版灌漿。", "v1": "公司", "q1": 1, "o1": 1}})
             },
             {
-              id: 'p_yiyang_202610',
-              label: '2026年10月 (紅梅)',
-              title: '紅梅點工工作記錄表',
+              id: 'p_labor_a_202610',
+              label: '2026年10月 (人力B)',
+              title: '人力B點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 10,
               monthLabel: '10',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 300,
-              vendorOrder: ["公司", "晟宏", "厚泉", "威辰", "顯文"],
-              days: generateDaysArray(2026, 10, 1, {"2026-10-05": {"am": 1, "pm": 1, "desc": "工區清潔", "v1": "晟宏", "q1": 1}, "2026-10-07": {"am": 1, "pm": 1, "desc": "拉止水帶", "v1": "晟宏", "q1": 1}, "2026-10-08": {"am": 1, "pm": 1, "desc": "B1FL拉止水帶", "v1": "晟宏", "q1": 1}, "2026-10-10": {"am": 1, "pm": 1, "desc": "B1FL高程、標高器", "v1": "厚泉", "q1": 1}, "2026-10-11": {"am": 1, "pm": 1, "desc": "B1FL版面清洗、工區垃圾", "v1": "威辰", "q1": 1}, "2026-10-12": {"am": 1, "pm": 1, "desc": "工區周邊環境清潔、B2FL版面清潔", "v1": "威辰", "q1": 1}, "2026-10-13": {"am": 2, "pm": 2, "ot": 1, "desc": "灌漿-柱四角刷洗", "v1": "公司", "q1": 2, "o1": 1}, "2026-10-15": {"am": 2, "pm": 2, "desc": "工區清潔", "v1": "公司", "q1": 2}, "2026-10-20": {"am": 2, "pm": 2, "desc": "B1F外牆土石清理、1F檯面清理", "v1": "顯文", "q1": 2}, "2026-10-22": {"am": 1, "pm": 1, "desc": "B1F半牆灌漿、工區環境整潔", "v1": "顯文", "q1": 1}, "2026-10-28": {"am": 1, "pm": 1, "desc": "B1F半牆灌漿、工區環境整潔", "v1": "公司", "q1": 1}})
+              vendorOrder: ["公司", "廠商F", "廠商H", "廠商C", "廠商E"],
+              days: generateDaysArray(2026, 10, 1, {"2026-10-05": {"am": 1, "pm": 1, "desc": "工區清潔", "v1": "廠商F", "q1": 1}, "2026-10-07": {"am": 1, "pm": 1, "desc": "拉止水帶", "v1": "廠商F", "q1": 1}, "2026-10-08": {"am": 1, "pm": 1, "desc": "B1FL拉止水帶", "v1": "廠商F", "q1": 1}, "2026-10-10": {"am": 1, "pm": 1, "desc": "B1FL高程、標高器", "v1": "廠商H", "q1": 1}, "2026-10-11": {"am": 1, "pm": 1, "desc": "B1FL版面清洗、工區垃圾", "v1": "廠商C", "q1": 1}, "2026-10-12": {"am": 1, "pm": 1, "desc": "工區周邊環境清潔、B2FL版面清潔", "v1": "廠商C", "q1": 1}, "2026-10-13": {"am": 2, "pm": 2, "ot": 1, "desc": "灌漿-柱四角刷洗", "v1": "公司", "q1": 2, "o1": 1}, "2026-10-15": {"am": 2, "pm": 2, "desc": "工區清潔", "v1": "公司", "q1": 2}, "2026-10-20": {"am": 2, "pm": 2, "desc": "B1F外牆土石清理、1F檯面清理", "v1": "廠商E", "q1": 2}, "2026-10-22": {"am": 1, "pm": 1, "desc": "B1F半牆灌漿、工區環境整潔", "v1": "廠商E", "q1": 1}, "2026-10-28": {"am": 1, "pm": 1, "desc": "B1F半牆灌漿、工區環境整潔", "v1": "公司", "q1": 1}})
             }
           ]
         },
         {
           id: 'cat_yigong',
-          name: '移工 (阿強)',
+          name: '移工 (專案A)',
           shortName: '移工',
           group: 'labor',
           unit: '工',
@@ -1530,15 +1530,15 @@
             {
               id: 'p_yigong_202611',
               label: '2026年11月',
-              title: '移工(阿強)點工工作記錄表',
+              title: '專案移工點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 11,
               monthLabel: '11',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1900,
               otRateUntaxed: 200,
               vendorOrder: ["公司"],
@@ -1547,24 +1547,24 @@
           ]
         },
         {
-          id: 'cat_yiyang_stone',
-          name: '驛陽.驛昌打石',
-          shortName: '驛陽打石',
+          id: 'cat_stone_a',
+          name: '打石工班A',
+          shortName: '打石A',
           group: 'stone',
           unit: '工',
           periods: [
             {
-              id: 'p_yiyang_stone_202607',
+              id: 'p_stone_a_202607',
               label: '2026年7月',
-              title: '驛陽打石點工工作記錄表',
+              title: '打石A點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 3000,
               otRateUntaxed: 250,
               vendorOrder: ["公司"],
@@ -1573,24 +1573,24 @@
           ]
         },
         {
-          id: 'cat_zhonglian',
-          name: '中聯 (點工)',
-          shortName: '中聯',
+          id: 'cat_labor_c',
+          name: '人力C (點工)',
+          shortName: '人力C',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_zhonglian_202607',
+              id: 'p_labor_c_202607',
               label: '2026年7月',
-              title: '中聯工工作記錄表',
+              title: '人力C點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 300,
               vendorOrder: ['公司'],
@@ -1599,24 +1599,24 @@
           ]
         },
         {
-          id: 'cat_meilijian',
-          name: '美利堅 (點工)',
-          shortName: '美利堅',
+          id: 'cat_labor_d',
+          name: '人力D (點工)',
+          shortName: '人力D',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_meilijian_202607',
+              id: 'p_labor_d_202607',
               label: '2026年7月',
-              title: '美利堅點工工作記錄表',
+              title: '人力D點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 250,
               vendorOrder: ['公司'],
@@ -1625,24 +1625,24 @@
           ]
         },
         {
-          id: 'cat_lida',
-          name: '利達 (點工)',
-          shortName: '利達',
+          id: 'cat_labor_e',
+          name: '人力E (點工)',
+          shortName: '人力E',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_lida_202607',
+              id: 'p_labor_e_202607',
               label: '2026年7月 (25日起)',
-              title: '利達點工工作記錄表',
+              title: '人力E點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 25,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 290,
               vendorOrder: ['公司'],
@@ -1651,24 +1651,24 @@
           ]
         },
         {
-          id: 'cat_wanshijie',
-          name: '萬事潔 (點工)',
-          shortName: '萬事潔',
+          id: 'cat_labor_f',
+          name: '人力F (點工)',
+          shortName: '人力F',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_wanshijie_202607',
+              id: 'p_labor_f_202607',
               label: '2026年7月',
-              title: '萬事潔點工工作記錄表',
+              title: '人力F點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1500,
               otRateUntaxed: 250,
               vendorOrder: ['公司'],
@@ -1677,24 +1677,24 @@
           ]
         },
         {
-          id: 'cat_xiangan',
-          name: '祥安 (點工)',
-          shortName: '祥安',
+          id: 'cat_labor_g',
+          name: '人力G (點工)',
+          shortName: '人力G',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_xiangan_202607',
+              id: 'p_labor_g_202607',
               label: '2026年7月 (16日起)',
-              title: '祥安點工工作記錄表',
+              title: '人力G點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 16,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1600,
               otRateUntaxed: 260,
               vendorOrder: ['公司'],
@@ -1703,24 +1703,24 @@
           ]
         },
         {
-          id: 'cat_changsheng',
-          name: '昶昇 (點工)',
-          shortName: '昶昇',
+          id: 'cat_labor_h',
+          name: '人力H (點工)',
+          shortName: '人力H',
           group: 'labor',
           unit: '工',
           periods: [
             {
-              id: 'p_changsheng_202607',
+              id: 'p_labor_h_202607',
               label: '2026年7月 (27日起)',
-              title: '昶昇點工工作記錄表',
+              title: '人力H點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 27,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 1800,
               otRateUntaxed: 230,
               vendorOrder: ['公司'],
@@ -1729,24 +1729,24 @@
           ]
         },
         {
-          id: 'cat_lida_stone',
-          name: '利達打石',
-          shortName: '利達打石',
+          id: 'cat_stone_b',
+          name: '打石工班B',
+          shortName: '打石B',
           group: 'stone',
           unit: '工',
           periods: [
             {
-              id: 'p_lida_stone_202607',
+              id: 'p_stone_b_202607',
               label: '2026年7月',
-              title: '利達打石點工工作記錄表',
+              title: '打石B點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '吳君浩',
+              recorder: '工務C',
               rateUntaxed: 2800,
               otRateUntaxed: 290,
               vendorOrder: ['公司'],
@@ -1755,24 +1755,24 @@
           ]
         },
         {
-          id: 'cat_wanshijie_stone',
-          name: '萬事潔打石',
-          shortName: '萬事潔打石',
+          id: 'cat_stone_c',
+          name: '打石工班C',
+          shortName: '打石C',
           group: 'stone',
           unit: '工',
           periods: [
             {
-              id: 'p_wanshijie_stone_202607',
+              id: 'p_stone_c_202607',
               label: '2026年7月',
-              title: '萬事潔打石點工工作記錄表',
+              title: '打石C點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 2600,
               otRateUntaxed: 260,
               vendorOrder: ['公司'],
@@ -1781,24 +1781,24 @@
           ]
         },
         {
-          id: 'cat_taoli_stone',
-          name: '桃利打石',
-          shortName: '桃利打石',
+          id: 'cat_stone_d',
+          name: '打石工班D',
+          shortName: '打石D',
           group: 'stone',
           unit: '工',
           periods: [
             {
-              id: 'p_taoli_stone_202607',
+              id: 'p_stone_d_202607',
               label: '2026年7月',
-              title: '桃利打石點工工作記錄表',
+              title: '打石D點工工作記錄表',
               summaryTitle: '廠商月分攤表',
-              site: '黃龍段304',
+              site: '示範段100',
               year: 2026,
               yearFormat: 'ad',
               month: 7,
               monthLabel: '7',
               startDay: 1,
-              recorder: '蔡沛諦',
+              recorder: '工務A',
               rateUntaxed: 2500,
               otRateUntaxed: 250,
               vendorOrder: ['公司'],
@@ -1807,69 +1807,69 @@
           ]
         },
         {
-          id: 'cat_longmeng_garbage',
-          name: '龍盟民生垃圾分攤',
-          shortName: '龍盟垃圾',
+          id: 'cat_garbage_a',
+          name: '清運A垃圾分攤',
+          shortName: '清運A',
           group: 'garbage',
           unit: '車',
           periods: [
             {
-              id: 'p_longmeng_114_9_10',
+              id: 'p_garbage_a_114_9_10',
               label: '114年 9-10月',
-              title: '龍盟垃圾分攤記錄表',
-              summaryTitle: '龍盟垃圾月分攤表',
-              site: '黃龍段304',
+              title: '清運A垃圾分攤記錄表',
+              summaryTitle: '清運A垃圾月分攤表',
+              site: '示範段100',
               year: 2025,
               yearFormat: 'roc',
               month: 9,
               monthLabel: '9-10',
               startDay: 25,
-              recorder: '林盟淳',
+              recorder: '工務B',
               unit: '車',
               rateUntaxed: 1500,
               otRateUntaxed: 0,
-              vendorOrder: ["公司", "晟宏", "顯文", "威辰"],
-              days: generateDaysArray(2025, 9, 25, {"2025-09-25": {"am": 2, "v1": "晟宏", "q1": 2}, "2025-09-30": {"am": 2, "v1": "顯文", "q1": 2}, "2025-10-04": {"am": 1, "v1": "威辰", "q1": 1}, "2025-10-10": {"am": 2, "v1": "公司", "q1": 2}, "2025-10-16": {"am": 1, "v1": "公司", "q1": 1}, "2025-10-22": {"am": 2.5, "v1": "公司", "q1": 2.5}})
+              vendorOrder: ["公司", "廠商F", "廠商E", "廠商C"],
+              days: generateDaysArray(2025, 9, 25, {"2025-09-25": {"am": 2, "v1": "廠商F", "q1": 2}, "2025-09-30": {"am": 2, "v1": "廠商E", "q1": 2}, "2025-10-04": {"am": 1, "v1": "廠商C", "q1": 1}, "2025-10-10": {"am": 2, "v1": "公司", "q1": 2}, "2025-10-16": {"am": 1, "v1": "公司", "q1": 1}, "2025-10-22": {"am": 2.5, "v1": "公司", "q1": 2.5}})
             },
             {
-              id: 'p_longmeng_114_10_11',
+              id: 'p_garbage_a_114_10_11',
               label: '114年 10-11月',
-              title: '龍盟垃圾分攤記錄表',
-              summaryTitle: '龍盟垃圾月分攤表',
-              site: '黃龍段304',
+              title: '清運A垃圾分攤記錄表',
+              summaryTitle: '清運A垃圾月分攤表',
+              site: '示範段100',
               year: 2025,
               yearFormat: 'roc',
               month: 10,
               monthLabel: '10-11',
               startDay: 23,
-              recorder: '林盟淳',
+              recorder: '工務B',
               unit: '車',
               rateUntaxed: 1500,
               otRateUntaxed: 0,
-              vendorOrder: ["公司", "晟宏", "顯文", "威辰", "新時代"],
-              days: generateDaysArray(2025, 10, 23, {"2025-10-23": {"am": 3, "v1": "公司", "q1": 3}, "2025-10-30": {"am": 2, "v1": "威辰", "q1": 1, "v2": "新時代", "q2": 1}, "2025-11-06": {"am": 1, "v1": "晟宏", "q1": 1}, "2025-11-13": {"am": 1, "v1": "顯文", "q1": 1}})
+              vendorOrder: ["公司", "廠商F", "廠商E", "廠商C", "廠商J"],
+              days: generateDaysArray(2025, 10, 23, {"2025-10-23": {"am": 3, "v1": "公司", "q1": 3}, "2025-10-30": {"am": 2, "v1": "廠商C", "q1": 1, "v2": "廠商J", "q2": 1}, "2025-11-06": {"am": 1, "v1": "廠商F", "q1": 1}, "2025-11-13": {"am": 1, "v1": "廠商E", "q1": 1}})
             }
           ]
         },
         {
-          id: 'cat_yangguang_garbage',
-          name: '陽光城市垃圾分攤',
-          shortName: '陽光城市',
+          id: 'cat_garbage_b',
+          name: '清運B垃圾分攤',
+          shortName: '清運B',
           group: 'garbage',
           unit: 'm³',
           periods: [
             {
-              id: 'p_yangguang_114_3',
+              id: 'p_garbage_b_114_3',
               label: '114年 3月',
-              title: '陽光城市垃圾分攤記錄表',
-              summaryTitle: '陽光城市垃圾月分攤表',
-              site: '黃龍段304',
+              title: '清運B垃圾分攤記錄表',
+              summaryTitle: '清運B垃圾月分攤表',
+              site: '示範段100',
               year: 2025,
               yearFormat: 'roc',
               month: 3,
               monthLabel: '3',
               startDay: 1,
-              recorder: '林盟淳',
+              recorder: '工務B',
               unit: 'm³',
               rateUntaxed: 750,
               otRateUntaxed: 300,
@@ -1881,15 +1881,15 @@
       ];
 
       return {
-        projectName: '黃龍段304',
+        projectName: '示範段100',
         projectDesc: '營造工程工務管理｜點工分擔與垃圾分擔各自獨立輸入／列印，扣款金額即時合併計入廠商分擔總表',
         activeMainTab: 'dashboard',
         laborSubView: 'edit',
         garbageSubView: 'edit',
-        selectedLaborCatId: 'cat_yiyang',
-        selectedLaborPeriodId: 'p_yiyang_202609',
-        selectedGarbageCatId: 'cat_longmeng_garbage',
-        selectedGarbagePeriodId: 'p_longmeng_114_9_10',
+        selectedLaborCatId: 'cat_labor_a',
+        selectedLaborPeriodId: 'p_labor_a_202609',
+        selectedGarbageCatId: 'cat_garbage_a',
+        selectedGarbagePeriodId: 'p_garbage_a_114_9_10',
         showAllMatrixCols: false,
         vendors,
         categories
@@ -2261,13 +2261,13 @@
           label: isG ? `${y - 1911}年${m}月` : `${y}年${m}月`,
           title: isG ? `${cat.shortName}分攤記錄表` : `${cat.shortName}點工工作記錄表`,
           summaryTitle: isG ? `${cat.shortName.replace(/垃圾$/, '')}垃圾月分攤表` : '廠商月分攤表',
-          site: appState.projectName || '黃龍段304',
+          site: appState.projectName || '示範段100',
           year: y,
           yearFormat: isG ? 'roc' : 'ad',
           month: m,
           monthLabel: String(m),
           startDay: 1,
-          recorder: isG ? '林盟淳' : '蔡沛諦',
+          recorder: isG ? '工務B' : '工務A',
           unit: isG ? (cat.unit || '車') : '工',
           rateUntaxed: isG ? 1500 : (cat.group === 'stone' ? 2800 : 1800),
           otRateUntaxed: isG ? 0 : 300,
@@ -2411,13 +2411,13 @@
         label: isG ? `${y - 1911}年${m}月` : `${y}年${m}月`,
         title: isG ? `${shortName}垃圾分攤記錄表` : `${name}工作記錄表`,
         summaryTitle: isG ? `${shortName.replace(/垃圾$/, '')}垃圾月分攤表` : '廠商月分攤表',
-        site: appState.projectName || '黃龍段304',
+        site: appState.projectName || '示範段100',
         year: y,
         yearFormat: isG ? 'roc' : 'ad',
         month: m,
         monthLabel: String(m),
         startDay: 1,
-        recorder: isG ? '林盟淳' : '蔡沛諦',
+        recorder: isG ? '工務B' : '工務A',
         unit,
         rateUntaxed,
         otRateUntaxed,
@@ -2537,7 +2537,7 @@
     }
 
     function updateHeaderProjectDisplay() {
-      const name = appState.projectName || '黃龍段304';
+      const name = appState.projectName || '示範段100';
       const desc = appState.projectDesc || '營造工程工務管理｜點工分擔與垃圾分擔各自獨立輸入／列印，扣款金額即時合併計入廠商分擔總表';
       const elTitle = document.getElementById('display-project-name');
       if (elTitle) elTitle.textContent = name;
@@ -2551,14 +2551,14 @@
     }
 
     function openProjectSettingsModal() {
-      document.getElementById('input-proj-name').value = appState.projectName || '黃龍段304';
+      document.getElementById('input-proj-name').value = appState.projectName || '示範段100';
       document.getElementById('input-proj-desc').value = appState.projectDesc || '';
       document.getElementById('check-sync-all-sites').checked = true;
       openModal('modal-project-settings');
     }
 
     function confirmProjectSettings() {
-      const name = document.getElementById('input-proj-name').value.trim() || '黃龍段304';
+      const name = document.getElementById('input-proj-name').value.trim() || '示範段100';
       const desc = document.getElementById('input-proj-desc').value.trim() || '營造工程工務管理';
       const syncAll = document.getElementById('check-sync-all-sites').checked;
 
@@ -3011,7 +3011,7 @@
     }
 
     /* ==========================================
-       TAB 2: LABOR MODULE (EDIT + PHOTO 1 PRINT)
+       TAB 2: LABOR MODULE (EDIT + 15-COL PRINT)
     =========================================== */
     function renderLaborModule() {
       const { cat, period } = getActiveModuleSelection('labor');
@@ -3472,7 +3472,7 @@
     }
 
     /* ==========================================
-       TAB 3: GARBAGE MODULE (EDIT + 1.JPG PRINT)
+       TAB 3: GARBAGE MODULE (EDIT + 12-COL PRINT)
     =========================================== */
     function renderGarbageModule() {
       const { cat, period } = getActiveModuleSelection('garbage');
@@ -3769,7 +3769,7 @@
 
       container.innerHTML = `
         <div class="grid gap-5 items-stretch" style="grid-template-columns: 51.5% 46.5%; justify-content: space-between;">
-          <!-- LEFT SIDE: 1.jpg 12-Column Garbage Allocation Record Table -->
+          <!-- LEFT SIDE: 12-Column Garbage Allocation Record Table -->
           <div class="excel-outer-box">
             <table class="excel-table">
               <colgroup>
@@ -3850,7 +3850,7 @@
             </table>
           </div>
 
-          <!-- RIGHT SIDE: 1.jpg 26-Row Monthly Garbage Summary + Bottom Price Table -->
+          <!-- RIGHT SIDE: 26-Row Monthly Garbage Summary + Bottom Price Table -->
           <div class="garbage-print-right-col flex flex-col justify-between">
             <div class="mt-5 excel-outer-box">
               <table class="excel-table">
@@ -3906,7 +3906,7 @@
               </table>
             </div>
 
-            <!-- Bottom-Right Unit Price Table (Matches 1.jpg pink untaxed cells) -->
+            <!-- Bottom-Right Unit Price Table (Pink untaxed cells) -->
             <div class="mt-4 mb-2 w-[82%] excel-outer-box">
               <table class="excel-table">
                 <thead>
@@ -4275,8 +4275,8 @@
         document.getElementById('new-period-unit').value = lastP.unit || cat.unit || '車';
         document.getElementById('new-period-rate').value = lastP.rateUntaxed;
         document.getElementById('new-period-otrate').value = lastP.otRateUntaxed;
-        document.getElementById('new-period-site').value = lastP.site || appState.projectName || '黃龍段304';
-        document.getElementById('new-period-recorder').value = lastP.recorder || (isG ? '林盟淳' : '蔡沛諦');
+        document.getElementById('new-period-site').value = lastP.site || appState.projectName || '示範段100';
+        document.getElementById('new-period-recorder').value = lastP.recorder || (isG ? '工務B' : '工務A');
       } else {
         const now = new Date();
         document.getElementById('new-period-title').value = isG ? `${cat.shortName}分攤記錄表` : `${cat.name}工作記錄表`;
@@ -4289,8 +4289,8 @@
         document.getElementById('new-period-unit').value = cat.unit || '車';
         document.getElementById('new-period-rate').value = isG ? 1500 : (cat.group === 'stone' ? 2800 : 1800);
         document.getElementById('new-period-otrate').value = isG ? 0 : 300;
-        document.getElementById('new-period-site').value = appState.projectName || '黃龍段304';
-        document.getElementById('new-period-recorder').value = isG ? '林盟淳' : '蔡沛諦';
+        document.getElementById('new-period-site').value = appState.projectName || '示範段100';
+        document.getElementById('new-period-recorder').value = isG ? '工務B' : '工務A';
       }
     }
 
@@ -4314,7 +4314,7 @@
       const unit = isG ? (document.getElementById('new-period-unit').value || cat.unit || '車') : '工';
       const rateUntaxed = Number(document.getElementById('new-period-rate').value || 0);
       const otRateUntaxed = Number(document.getElementById('new-period-otrate').value || 0);
-      const site = document.getElementById('new-period-site').value.trim() || appState.projectName || '黃龍段304';
+      const site = document.getElementById('new-period-site').value.trim() || appState.projectName || '示範段100';
       const recorder = document.getElementById('new-period-recorder').value.trim() || '';
 
       if (!Array.isArray(cat.periods)) cat.periods = [];
@@ -4440,7 +4440,7 @@
       appState = createInitialState();
       saveState();
       closeModal('modal-reset-confirm');
-      showToast('已重置回《黃龍段304代墊點工.xlsx》原始資料');
+      showToast('已重置回系統內建示範資料');
       pulseSaveIndicators();
       renderAll();
     }
@@ -4450,7 +4450,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `${appState.projectName || '黃龍段304'}_點工與垃圾分擔備份_${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `${appState.projectName || '示範段100'}_點工與垃圾分擔備份_${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
       showToast('已下載系統備份檔 (.json)');
@@ -4680,7 +4680,7 @@
       const XLSX = OfflineXLSX;
       const wb = XLSX.utils.book_new();
       const { summaryList } = computeProjectTotals();
-      const projName = appState.projectName || '黃龍段304';
+      const projName = appState.projectName || '示範段100';
 
       const summaryAoA = [
         [`${projName} 廠商分攤與扣款比例控管總表（點工＋打石＋垃圾合併）`],
